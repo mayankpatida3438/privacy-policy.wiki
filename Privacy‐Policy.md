@@ -77,7 +77,7 @@ PermissionsScreen
 Notifications (POST_NOTIFICATIONS on Android 13+)
 To inform you about driver selection, ride updates, and important alerts. Requested at runtime for supported Android versions.
 Internet
-To communicate securely with our backend (https://api.pickupkaro.in) and third‑party services (e.g., Google Maps APIs).
+To communicate securely with our backend and third‑party services (e.g., Google Maps APIs).
 Vibrate
 To add vibration feedback for critical notifications.
 Receive Boot Completed
